@@ -1,0 +1,10 @@
+{
+  "name": "fullstack-chat-app",
+  "private": true,
+  "scripts": {
+    "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "dev": "npm run dev --prefix backend",
+    "start": "npm run build && npm start --prefix backend"
+  }
+}
