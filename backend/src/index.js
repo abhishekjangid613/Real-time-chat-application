@@ -51,7 +51,7 @@ if (process.env.NODE_ENV === "production") {
 const startServer = async () => {
   await connectDB();
   server.listen(PORT, () => {
-    console.log("server is running on PORT:" + PORT);
+    console.log(`Backend server running at http://localhost:${PORT}`);
   });
 };
 
